@@ -1,0 +1,27 @@
+import Navbar from '@/components/Navbar'
+import Hero from '@/components/Hero'
+import Experience from '@/components/Experience'
+import FeaturedWork from '@/components/FeaturedWork'
+import OptimizationAndEdge from '@/components/OptimizationAndEdge'
+import ResearchWorks from '@/components/ResearchWorks'
+import Skills from '@/components/Skills'
+import Achievements from '@/components/Achievements'
+import Contact from '@/components/Contact'
+import Footer from '@/components/Footer'
+
+export default function Home() {
+  return (
+    <main className="bg-slate-950 overflow-hidden text-slate-300">
+      <Navbar />
+      <Hero />
+      <Experience />
+      <FeaturedWork />
+      <OptimizationAndEdge />
+      <ResearchWorks />
+      <Skills />
+      <Achievements />
+      <Contact />
+      <Footer />
+    </main>
+  )
+}
