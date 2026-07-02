@@ -206,7 +206,3 @@ For questions about customization or feature additions:
 This portfolio template is provided as-is for personal and professional use.
 
 ---
-
-**Build by**: AI-assisted portfolio generator
-**Last Updated**: 2026
-**Status**: Production Ready ✅
