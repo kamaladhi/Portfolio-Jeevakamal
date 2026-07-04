@@ -1,29 +1,39 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Brain, Cpu, Network, Server } from 'lucide-react'
+import { Brain, Server, Database, Settings, Activity, Sparkles } from 'lucide-react'
 
 export default function Skills() {
   const skillCategories = [
     {
-      title: 'Advanced Deep Learning & CV',
+      title: 'Generative AI & LLMs',
+      icon: <Sparkles className="text-indigo-400" size={28} />,
+      skills: ['LLMs', 'Prompt Engineering', 'RAG', 'GraphRAG', 'PEFT / LoRA', 'Model Quantization', 'LangChain / LangGraph', 'Llama 3.1']
+    },
+    {
+      title: 'AI & Deep Learning',
       icon: <Brain className="text-purple-400" size={28} />,
-      skills: ['Physics-Informed NNs', 'LLMs', 'LSTMs & Attention', 'Computer Vision', 'Federated Learning', 'YOLOv8', 'RetinaNet', 'ResNet-50']
+      skills: ['Physics-Informed NNs (PINNs)', 'CNNs & LSTMs', 'Attention Mechanisms', 'Semantic Search', 'NLP & Translation', 'Computer Vision / YOLO', 'Speech Recognition (ASR)', 'Time Series Forecasting']
     },
     {
-      title: 'GenAI & Optimization',
-      icon: <Cpu className="text-indigo-400" size={28} />,
-      skills: ['RAG', 'XAI (Explainable AI)', 'Conversational AI', 'LangChain', 'FAISS', 'LoRA (PEFT)', 'Unsloth', 'Quantization', 'Whisper (Voice AI)', 'HPC Benchmarking']
-    },
-    {
-      title: 'IoT & Embedded AI',
-      icon: <Network className="text-emerald-400" size={28} />,
-      skills: ['Digital Twins', 'Model Predictive Control', 'Extended Kalman Filters', 'SUMO Simulation', 'IoT Sensor Networks', 'Robotics', 'MQTT']
-    },
-    {
-      title: 'Core Engineering & Backend',
+      title: 'Backend Engineering',
       icon: <Server className="text-blue-400" size={28} />,
-      skills: ['PyTorch', 'Python', 'FastAPI', 'Docker', 'Redis', 'Git', 'REST APIs', 'Scikit-Learn']
+      skills: ['Python', 'C++', 'FastAPI', 'RESTful APIs', 'System Architecture', 'API Orchestration', 'Algorithm Development', 'JWT Security']
+    },
+    {
+      title: 'Data Engineering & HPC',
+      icon: <Database className="text-emerald-400" size={28} />,
+      skills: ['Vector DBs (FAISS)', 'Graph DBs (Neo4j)', 'Redis', 'SQLite', 'CUDA / GPU Acceleration', 'Parallel Programming', 'OpenMP', 'Memory Profiling']
+    },
+    {
+      title: 'DevOps & Tools',
+      icon: <Settings className="text-orange-400" size={28} />,
+      skills: ['Docker', 'Git / Version Control', 'PyTorch', 'Hugging Face', 'OpenCV']
+    },
+    {
+      title: 'Domain & Simulation',
+      icon: <Activity className="text-rose-400" size={28} />,
+      skills: ['Electric Vehicles (EV)', 'Smart Grids', 'Digital Twins', 'Cyber-Physical Systems', 'SUMO Simulation', 'MATLAB/Simulink', 'HealthTech Data']
     }
   ]
 
@@ -48,15 +58,15 @@ export default function Skills() {
           <div className="glass p-6 md:p-8 rounded-2xl border-l-4 border-l-purple-500 border-t border-t-white/5 border-r border-r-white/5 border-b border-b-white/5 max-w-4xl relative overflow-hidden group bg-slate-900/50">
             <div className="absolute top-0 right-0 w-32 h-32 bg-purple-500/10 blur-[50px] rounded-full pointer-events-none" />
             <h3 className="text-xl md:text-2xl font-bold text-slate-200 mb-3 flex items-center gap-2">
-               AI Systems Engineer — <span className="text-purple-400">Beyond the API</span>
+               AI Systems Engineer — <span className="text-purple-400">Bridging AI & Systems</span>
             </h3>
             <p className="text-slate-400 leading-relaxed text-base md:text-lg">
-              Specializing in training custom architectures from scratch, optimizing massive models for resource-constrained edge hardware, enforcing complex physical and mathematical constraints on neural networks, and deploying robust AI into mission-critical Cyber-Physical Systems.
+              Specializing in building end-to-end AI pipelines, from training custom architectures and fine-tuning large language models to deploying robust, high-performance backends for mission-critical and domain-specific applications.
             </p>
           </div>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {skillCategories.map((category, idx) => (
             <motion.div
               key={idx}
@@ -76,7 +86,7 @@ export default function Skills() {
                 <h3 className="text-lg font-bold text-slate-200 leading-tight">{category.title}</h3>
               </div>
 
-              <div className="flex flex-wrap gap-2 mt-auto relative z-10">
+              <div className="flex flex-wrap gap-2 mt-4 relative z-10">
                 {category.skills.map((skill, i) => (
                   <span
                     key={i}

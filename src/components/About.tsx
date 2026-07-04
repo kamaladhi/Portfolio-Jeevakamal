@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { GraduationCap, Briefcase, ChevronRight } from 'lucide-react'
+import { GraduationCap, ChevronRight } from 'lucide-react'
 
 export default function About() {
   const education = [

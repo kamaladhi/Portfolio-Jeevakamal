@@ -1,10 +1,19 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Cpu, ArrowUpRight } from 'lucide-react'
+import { Cpu, ArrowUpRight, Database } from 'lucide-react'
 
 export default function OptimizationAndEdge() {
   const sections = [
+    {
+      category: 'Agentic Knowledge Graph',
+      icon: <Database className="text-cyan-400" size={32} />,
+      title: 'ResearchOS: Enterprise GraphRAG Platform',
+      description: 'Built an autonomous AI research operating system using Multimodal RAG and LangGraph agents. Engineered a tri-service microservice architecture (Nginx, FastAPI, Neo4j) to extract entities from ArXiv papers and construct explicit, traversable Knowledge Graphs for hallucination-free reasoning.',
+      tech: ['FastAPI', 'Neo4j', 'LangGraph', 'GraphRAG', 'Docker'],
+      link: 'https://github.com/kamaladhi/ResearchOS',
+      gradient: 'from-cyan-500/20 to-transparent border-cyan-500/20'
+    },
     {
       category: 'Model Engineering & Optimization',
       icon: <Cpu className="text-indigo-400" size={32} />,
@@ -31,8 +40,8 @@ export default function OptimizationAndEdge() {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-indigo-500 rounded-full"></div>
         </motion.div>
-
-        <div className="grid md:grid-cols-1 gap-8 max-w-4xl">
+        
+        <div className="grid md:grid-cols-2 gap-8 max-w-6xl">
           {sections.map((sec, idx) => (
             <motion.div
               key={idx}

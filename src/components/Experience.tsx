@@ -2,7 +2,7 @@
 
 import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
-import { Server, Activity, Database, Workflow, CheckCircle } from 'lucide-react'
+import { Activity, Database, CheckCircle } from 'lucide-react'
 
 export default function Experience() {
   const containerRef = useRef<HTMLDivElement>(null)

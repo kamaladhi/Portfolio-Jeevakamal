@@ -20,8 +20,8 @@ const jetbrains = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Jeevakamal | AI Systems Engineer',
-  description: 'Portfolio of Jeevakamal K R, an AI Systems Engineer specializing in scalable architectures, hybrid RAG pipelines, and edge optimization.',
+  title: 'JEEVAKAMAL K R',
+  description: 'Portfolio of Jeevakamal K R, an AI Systems Engineer building end-to-end GenAI pipelines, custom Deep Learning models, and robust backend architectures.',
 }
 
 export default function RootLayout({

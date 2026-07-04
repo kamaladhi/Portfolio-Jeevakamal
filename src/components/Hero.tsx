@@ -4,25 +4,7 @@ import { motion } from 'framer-motion'
 import { Github, Linkedin, Mail, Download, ArrowDown, Terminal } from 'lucide-react'
 
 export default function Hero() {
-  const codeSnippet = `import torch
-import torch.nn as nn
 
-class JeevakamalNet(nn.Module):
-    def __init__(self):
-        super().__init__()
-        self.skills = nn.Sequential(
-            MLOpsLayer(deploy=True),
-            RAGPipeline(mode='hybrid'),
-            EdgeOptimization(target='WASM')
-        )
-        
-    def forward(self, input):
-        # Transforming complex requirements
-        # into production-grade systems
-        return self.skills(input)
-        
-# Status: Ready for Deployment
-model = JeevakamalNet().to('cuda')`;
 
   return (
     <section className="relative min-h-screen flex items-center pt-20 pb-12 px-4 overflow-hidden bg-transparent">
