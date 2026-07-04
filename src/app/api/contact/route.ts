@@ -19,7 +19,7 @@ export async function POST(request: Request) {
     
     const data = await resend.emails.send({
       from: 'Portfolio Contact Form <onboarding@resend.dev>',
-      to: ['jeevakamal2005@gmail.com'], // Send to your email
+      to: ['jeevakamal2005@gmail.com'], // Send to your verified Resend email
       replyTo: email, // Set the reply-to to the recruiter's email
       subject: `New Message from ${name} via Portfolio`,
       html: `
