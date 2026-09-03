@@ -13,13 +13,13 @@ module.exports = {
         mono: ['var(--font-mono)', 'monospace'],
       },
       colors: {
-        background: '#020617', // slate-950
-        surface: 'rgba(30, 41, 59, 0.3)', // gray-800/30
-        primary: '#a855f7', // purple-500
-        secondary: '#4f46e5', // indigo-600
-        accent: '#06b6d4', // cyan-500
-        textPrimary: '#f8fafc', // slate-50
-        textSecondary: '#94a3b8', // slate-400
+        background: 'rgb(var(--bg-color) / <alpha-value>)',
+        surface: 'var(--surface)',
+        primary: 'rgb(var(--primary) / <alpha-value>)',
+        secondary: 'rgb(var(--secondary) / <alpha-value>)',
+        accent: 'rgb(var(--accent) / <alpha-value>)',
+        textPrimary: '#f8fafc', 
+        textSecondary: 'rgb(var(--text-color) / <alpha-value>)', 
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',

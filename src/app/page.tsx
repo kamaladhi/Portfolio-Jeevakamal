@@ -3,6 +3,7 @@ import Hero from '@/components/Hero'
 import Experience from '@/components/Experience'
 import FeaturedWork from '@/components/FeaturedWork'
 import OptimizationAndEdge from '@/components/OptimizationAndEdge'
+import Publications from '@/components/Publications'
 import ResearchWorks from '@/components/ResearchWorks'
 import Skills from '@/components/Skills'
 import Achievements from '@/components/Achievements'
@@ -17,6 +18,7 @@ export default function Home() {
       <Experience />
       <FeaturedWork />
       <OptimizationAndEdge />
+      <Publications />
       <ResearchWorks />
       <Skills />
       <Achievements />

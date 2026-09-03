@@ -1,14 +1,18 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { Menu, X, FileText } from 'lucide-react'
+import { Menu, X, FileText, Palette } from 'lucide-react'
 import Link from 'next/link'
+import { useTheme } from 'next-themes'
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const { theme, setTheme } = useTheme()
+  const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
+    setMounted(true)
     const handleScroll = () => {
       setScrolled(window.scrollY > 50)
     }
@@ -20,9 +24,16 @@ export default function Navbar() {
     { href: '#about', label: 'About' },
     { href: '#experience', label: 'Experience' },
     { href: '#projects', label: 'Projects' },
+    { href: '#publications', label: 'Publications' },
     { href: '#skills', label: 'Skills' },
     { href: '#contact', label: 'Contact' },
   ]
+
+  const cycleTheme = () => {
+    if (theme === 'dark') setTheme('cyberpunk')
+    else if (theme === 'cyberpunk') setTheme('ocean')
+    else setTheme('dark')
+  }
 
   return (
     <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-slate-950/80 backdrop-blur-md border-b border-white/10 shadow-lg' : 'bg-transparent'}`}>

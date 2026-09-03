@@ -8,12 +8,12 @@ export default function Skills() {
     {
       title: 'Generative AI & LLMs',
       icon: <Sparkles className="text-indigo-400" size={28} />,
-      skills: ['LLMs', 'Prompt Engineering', 'RAG', 'GraphRAG', 'PEFT / LoRA', 'Model Quantization', 'LangChain / LangGraph', 'Llama 3.1']
+      skills: ['LLMs', 'Prompt Engineering', 'RAG', 'GraphRAG', 'PEFT / LoRA', 'Model Quantization', 'LangChain / LangGraph', 'Llama 3.1', 'BLIP / Vision-Language']
     },
     {
       title: 'AI & Deep Learning',
       icon: <Brain className="text-purple-400" size={28} />,
-      skills: ['Physics-Informed NNs (PINNs)', 'CNNs & LSTMs', 'Attention Mechanisms', 'Semantic Search', 'NLP & Translation', 'Computer Vision / YOLO', 'Speech Recognition (ASR)', 'Time Series Forecasting']
+      skills: ['Physics-Informed NNs (PINNs)', 'CNNs & LSTMs', 'Attention Mechanisms', 'Semantic Search', 'NLP & Translation', 'Computer Vision / YOLO', 'Speech Recognition (ASR)', 'Time Series Forecasting', 'Emotion Recognition']
     },
     {
       title: 'Backend Engineering',

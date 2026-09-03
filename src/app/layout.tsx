@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Space_Grotesk, Poppins, JetBrains_Mono } from 'next/font/google'
 import MagicCursor from '@/components/MagicCursor'
+import { ThemeProvider } from '@/components/ThemeProvider'
 import './globals.css'
 
 const spaceGrotesk = Space_Grotesk({
@@ -20,8 +21,21 @@ const jetbrains = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'JEEVAKAMAL K R',
+  title: 'JEEVAKAMAL K R | AI Systems Engineer',
   description: 'Portfolio of Jeevakamal K R, an AI Systems Engineer building end-to-end GenAI pipelines, custom Deep Learning models, and robust backend architectures.',
+  keywords: ['AI Engineer', 'Machine Learning', 'GenAI', 'Deep Learning', 'Portfolio', 'Jeevakamal K R', 'Python', 'PyTorch', 'PINNs'],
+  openGraph: {
+    title: 'JEEVAKAMAL K R | AI Systems Engineer',
+    description: 'Portfolio of Jeevakamal K R, an AI Systems Engineer building end-to-end GenAI pipelines, custom Deep Learning models, and robust backend architectures.',
+    siteName: 'Jeevakamal Portfolio',
+    locale: 'en_US',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'JEEVAKAMAL K R | AI Systems Engineer',
+    description: 'Portfolio of Jeevakamal K R, an AI Systems Engineer building end-to-end GenAI pipelines.',
+  },
 }
 
 export default function RootLayout({
@@ -30,10 +44,12 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className="scroll-smooth dark">
-      <body className={`${spaceGrotesk.variable} ${poppins.variable} ${jetbrains.variable} font-sans bg-slate-950 text-slate-200 antialiased selection:bg-purple-500/30 selection:text-purple-200`}>
-        <MagicCursor />
-        {children}
+    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+      <body className={`${spaceGrotesk.variable} ${poppins.variable} ${jetbrains.variable} font-sans antialiased selection:bg-primary/30 selection:text-primary`}>
+        <ThemeProvider attribute="data-theme" defaultTheme="dark" enableSystem={false}>
+          <MagicCursor />
+          {children}
+        </ThemeProvider>
       </body>
     </html>
   )
